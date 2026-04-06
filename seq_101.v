@@ -21,10 +21,10 @@ output           clkIndicator;
 output reg       out;
 output reg [1:0] state;
 // instantiate clk_div
-clk_div divicer(
+clk_div divider(
 .clkOut(clk),
 .clkOut2(clkIndicator),
-.clkIn(clkIn
+.clkIn(clkIn)
 );
 	
 // state assignment
